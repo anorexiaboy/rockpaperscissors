@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Roboto Mono';
+}
+
+body {
+    background-color: black;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    font-weight: 450;
+    color: #ffce0d;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    gap: 50px;
+}
+
+footer button {
+    border: none;
+    background: none;
+}
+
+.player-buttons {
+    width: 200px;
+    height: 200px;
+    transition:  0.2s;
+}
+
+.player-buttons:hover {
+    width: 220px;
+    height: 220px;
+}
+
+#opponent-window {
+    width: 350px;
+    height: 350px;
+    transition:  0.14s;
+}
+
+#opponent-window:hover {
+    width: 365px;
+    height: 365px;
+}

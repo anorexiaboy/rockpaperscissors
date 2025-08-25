@@ -9,19 +9,25 @@
 </head>
 </head>
 <body>
+    <video id = "screamer" autoplay src="images/scream.mp4"></video>
     <header>
-        <h1>Rock, Paper, Scissors!</h1>
+        <h1 id="gameName">Rock, Paper, Scissors!</h1>
     </header>
     <main>
         <div>
-            <img src="images/Tap.png" id="opponent-window">
+            <img src="images/Opponent.png" draggable="false" id="opponent-window">
+        </div>
+        <div class="main-buttons">
+            <button onclick="answerYes()" class="choise-btn">Yes!</button>
+            <a href="https://ab3.army/" class="choise-btn">No!</a>
+            <button onclick="jumpscare()" class="choise-btn">Do not touch!</button>
         </div>
     </main>
     <footer>
-        <button onclick="#"><img src="images/Rock.png" class="player-buttons"></button>
-        <button onclick="#"><img src="images/Paper.png" class="player-buttons"></button>
-        <button onclick="#"><img src="images/Scissors.png" class="player-buttons"></button>
+            <button onclick="pickRock()" class="player-buttons"><img src="images/Rock.png" draggable="false" class="image-player-buttons hidden"></button>
+            <button onclick="pickPaper()" class="player-buttons"><img src="images/Paper.png" draggable="false" class="image-player-buttons hidden"></button>
+            <button onclick="pickScissors()" class="player-buttons"><img src="images/Scissors.png" draggable="false" class="image-player-buttons hidden"></button>
     </footer>
-<script src="code.js"></script> 
+<script type="module" src="code.js"></script> 
 </body>
 </html>

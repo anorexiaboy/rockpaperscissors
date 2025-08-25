@@ -6,6 +6,10 @@
     font-family: 'Roboto Mono';
 }
 
+a {
+    text-decoration: none;
+}
+
 body {
     background-color: black;
 }
@@ -14,23 +18,91 @@ h1 {
     display: flex;
     justify-content: center;
     align-items: center;
-    margin-top: 60px;
+    margin-top: 50px;
     font-weight: 450;
     color: #ffce0d;
+}
+
+#gameName {
+    overflow: hidden;
+    transition: max-height 0.5s ease, opacity 0.5s ease;
+    max-height: 45px;
+    opacity: 1;
+}
+
+#gameName.animation {
+    max-height: 0;
+    opacity: 0;
 }
 
 main {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-direction: column;
     margin-top: 60px;
 }
+
+.main-buttons {
+    display: flex;
+    margin-top: 30px;
+    gap: 30px;
+}
+
+.main-buttons a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    border: 6px solid #ffce0d;
+    border-radius: 8px;
+    width: 88px;
+    height: 58px;
+    color:#ffce0d;
+    font-size: 20px;
+    transition: 0.14s;
+}
+
+.main-buttons a:hover {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    border: 6px solid #ffce0d;
+    border-radius: 8px;
+    width: 93px;
+    height: 63px;
+    color:#ffce0d;
+    font-size: 23px;
+}
+
+.choise-btn {
+    width: 100px;
+    height: 70px;
+    color:#ffce0d;
+    background-color: black;
+    border: 6px solid #ffce0d;
+    border-radius: 8px;
+    font-size: 20px;
+    transition: 0.14s;
+}
+
+.choise-btn:hover {
+    width: 105px;
+    height: 75px;
+    color:#ffce0d;
+    background-color: black;
+    border: 6px solid #ffce0d;
+    border-radius: 8px;
+    font-size: 23px;
+}
+
 
 footer {
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 100px;
+    margin-top: 90px;
     gap: 50px;
 }
 
@@ -39,24 +111,36 @@ footer button {
     background: none;
 }
 
-.player-buttons {
+.image-player-buttons {
     width: 200px;
     height: 200px;
-    transition:  0.2s;
+    transition: width 0.2s ease, height 0.2s ease, opacity 0.8s ease;
+    opacity: 0;
 }
 
-.player-buttons:hover {
+.image-player-buttons:hover {
     width: 220px;
     height: 220px;
 }
 
-#opponent-window {
-    width: 350px;
-    height: 350px;
-    transition:  0.14s;
+.image-player-buttons.visibility {
+    opacity: 1;
 }
 
-#opponent-window:hover {
-    width: 365px;
-    height: 365px;
+.image-player-buttons:active {
+    width: 210px;
+    height: 210px;
+}
+
+#opponent-window {
+    width: 360px;
+    height: 350px;
+}
+
+#screamer {
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    object-fit: cover;
+    display: none;
 }
